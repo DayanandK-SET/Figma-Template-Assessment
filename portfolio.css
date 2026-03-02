@@ -41,12 +41,14 @@ color:white;
 transition:.3s;
 }
 
-nav a:hover
+nav a:hover{
+color:#3b82f6;
+}
 
 .cta-btn{
 background:linear-gradient(45deg,#2563eb,#1d4ed8);
 padding:8px 18px;
-border-radius:6px;
+color:white;
 }
 
 .active-link{
@@ -324,3 +326,4 @@ gap:60px;
 grid-template-columns:1fr;
 }
 }
+
